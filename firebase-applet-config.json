@@ -3,7 +3,7 @@
   "appId": "1:605602001685:web:12082cc5a9635c74b26f1c",
   "apiKey": "AIzaSyAD-WyU8x2VXJOXY7NYXQGJx33fqlee2NY",
   "authDomain": "tumkurrealtorswebapp.firebaseapp.com",
-  "firestoreDatabaseId": "tumkur-realtors-fresh",
+  "firestoreDatabaseId": "dbid",
   "storageBucket": "tumkurrealtorswebapp.firebasestorage.app",
   "messagingSenderId": "605602001685",
   "measurementId": "",
