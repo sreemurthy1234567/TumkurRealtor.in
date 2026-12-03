@@ -471,7 +471,7 @@ export function ResidentialIndustrialPage({
                   <button
                     type="button"
                     onClick={() => onOpenProperty(item, 'details')}
-                    className="h-10 rounded-lg bg-[#EFEEEB] hover:bg-[#E4E2DF] text-[#1B1C1A] text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
+                    className="h-10 rounded-lg bg-[#AC2A5E] hover:bg-[#8C0B46] text-white text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
                   >
                     <Eye className="w-4 h-4" />
                     <span>{isSold ? 'Sold Reference' : 'View Details'}</span>

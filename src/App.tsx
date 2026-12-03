@@ -641,8 +641,20 @@ export default function App() {
     [compareIds, properties]
   );
 
+  const isTestEnvironment = import.meta.env.VITE_APP_ENV === 'test';
+
   return (
     <div className="min-h-screen bg-[#FBF9F6] text-[#1B1C1A] font-sans antialiased">
+      {isTestEnvironment && (
+        <div
+          role="banner"
+          aria-label="Test environment indicator"
+          className="sticky top-0 z-50 w-full bg-[#FC8127] text-[#0F1115] px-3 py-1 text-center text-[11px] font-bold uppercase tracking-[0.18em] border-b border-[#0F1115]/15"
+        >
+          TEST ENVIRONMENT
+        </div>
+      )}
+
       {/* Toast Notification */}
       {toastMessage && (
         <div

@@ -252,7 +252,7 @@ export function ResetPasswordPage({
             </div>
 
             <div className="flex items-center gap-3">
-              <BrandMark className="w-11 h-11 shrink-0" />
+              <BrandMark className="w-12 h-12 shrink-0" />
               <div className="flex flex-col">
                 <span className="font-display text-lg font-bold tracking-tight text-white">
                   Tumkur Realtors
@@ -292,7 +292,7 @@ export function ResetPasswordPage({
           <div className="w-full max-w-md mx-auto flex flex-col gap-6">
             <div className="flex flex-col items-center text-center gap-2">
               <div className="relative w-14 h-14 rounded-xl bg-[#F5F3F0] border border-[#E4E2DF] flex items-center justify-center">
-                <BrandMark className="w-9 h-9" />
+                <BrandMark className="w-11 h-11" />
                 <div className="absolute -bottom-1.5 -right-1.5 w-6 h-6 rounded-full bg-[#FC8127] flex items-center justify-center text-white shadow">
                   <KeyRound className="w-3.5 h-3.5" />
                 </div>

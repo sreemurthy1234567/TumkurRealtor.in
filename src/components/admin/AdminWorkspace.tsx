@@ -261,7 +261,7 @@ export function AdminWorkspace({
         <div className="px-6 pt-6 pb-4 flex flex-col gap-2 border-b border-white/10">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2.5">
-              <BrandMark className="w-9 h-9 shrink-0" />
+              <BrandMark className="w-11 h-11 shrink-0" />
               <div className="flex flex-col">
                 <span className="font-display text-base font-bold text-white tracking-tight leading-none">
                   Tumkur Realtors

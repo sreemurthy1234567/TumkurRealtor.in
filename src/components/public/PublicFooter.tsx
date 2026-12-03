@@ -13,7 +13,7 @@ export function PublicFooter({ onNavigate, siteContent }: PublicFooterProps) {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
           <div className="md:col-span-5 flex flex-col gap-3">
             <div className="flex items-center gap-3">
-              <BrandMark className="w-9 h-9 shrink-0" />
+              <BrandMark className="w-11 h-11 shrink-0" />
               <div className="flex flex-col">
                 <span className="font-display font-bold tracking-tight text-lg text-white">
                   Tumkur Realtors

@@ -7,7 +7,7 @@ export const IMAGE_ASSETS = {
   resiVilla: '/src/assets/images/resi_luxury_villa_1796011080226.jpg',
   resiPlots: '/src/assets/images/resi_gated_plots_1796011080605.jpg',
   indKiadb: '/src/assets/images/ind_kiadb_logistics_1796011081070.jpg',
-  founderPortrait: '/src/assets/images/founder_srinivas_portrait_1796037056477.jpg',
+  founderPortrait: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_12.22.55_PM_4a44f23b.jpeg',
 };
 
 export const INITIAL_SITE_CONTENT: SiteContent = {

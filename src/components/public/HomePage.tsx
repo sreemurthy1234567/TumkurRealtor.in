@@ -1182,7 +1182,7 @@ export function HomePage({
                       <button
                         type="button"
                         onClick={() => onOpenProperty(property, 'details')}
-                        className="h-10 rounded-lg bg-[#EFEEEB] hover:bg-[#E4E2DF] text-[#1B1C1A] text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
+                        className="h-10 rounded-lg bg-[#AC2A5E] hover:bg-[#8C0B46] text-white text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
                       >
                         <Eye className="w-4 h-4" />
                         <span>{isSold ? 'Sold Reference' : 'Details'}</span>
@@ -1316,9 +1316,9 @@ export function HomePage({
                           <button
                             type="button"
                             onClick={() => onOpenProperty(property, 'tour')}
-                            className="h-11 w-full rounded-lg bg-[#0F1115] hover:bg-[#AC2A5E] text-white text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap"
+                            className="h-11 w-full rounded-lg bg-gradient-to-r from-[#AC2A5E] to-[#FC8127] hover:from-[#8C0B46] hover:to-[#E06A14] text-white font-display text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 shadow-sm transition-all whitespace-nowrap"
                           >
-                            <Youtube className="w-4 h-4 text-[#FC8127]" />
+                            <Youtube className="w-4 h-4 shrink-0" />
                             <span>Watch Property Tour</span>
                           </button>
                         </div>
@@ -1381,7 +1381,7 @@ export function HomePage({
                 <div className="relative aspect-[3/4] w-full overflow-hidden rounded-xl bg-[#EFEEEB]">
                   <ImageWithFallback
                     src={IMAGE_ASSETS.founderPortrait}
-                    fallbackSrc="/assets/aistudio/PP_Size_65f1ff73.Jpg"
+                    fallbackSrc="/assets/aistudio/WhatsApp_Image_2026-12-02_at_12.22.55_PM_4a44f23b.jpeg"
                     alt="Srinivas Murthy B H, Founder of Tumkur Realtors"
                     loading="lazy"
                     decoding="async"
@@ -1396,7 +1396,7 @@ export function HomePage({
                   <h3 className="font-display text-xl sm:text-2xl font-bold text-[#0F1115] tracking-tight">
                     Srinivas Murthy B H
                   </h3>
-                  <BrandMark className="w-6 h-6 shrink-0" />
+                  <BrandMark className="w-10 h-10 shrink-0" />
                 </div>
                 <p className="font-display text-xs font-bold uppercase tracking-[0.16em] text-[#AC2A5E]">
                   Founder – Tumkur Realtors

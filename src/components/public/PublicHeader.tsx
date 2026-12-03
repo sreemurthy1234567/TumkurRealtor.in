@@ -127,7 +127,7 @@ export function PublicHeader({
           onClick={() => onNavigate('home')}
           className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AC2A5E] rounded-md"
         >
-          <BrandMark className="w-8 h-8 shrink-0" />
+          <BrandMark className="w-10 h-10 shrink-0" />
           <span className="font-display text-lg font-bold tracking-tight text-[#0F1115] whitespace-nowrap shrink-0">
             Tumkur Realtors
           </span>

@@ -298,7 +298,7 @@ export function PropertyComparisonModal({
                                 onClose();
                                 onOpenDossier(prop);
                               }}
-                              className="flex-1 h-8 rounded-md bg-[#0F1115] text-white text-[11px] font-semibold inline-flex items-center justify-center gap-1"
+                              className="flex-1 h-8 rounded-md bg-[#AC2A5E] hover:bg-[#8C0B46] text-white text-[11px] font-semibold inline-flex items-center justify-center gap-1 transition-colors"
                             >
                               <Eye className="w-3.5 h-3.5" />
                               <span>{isSold ? 'Sold Reference' : 'Dossier'}</span>

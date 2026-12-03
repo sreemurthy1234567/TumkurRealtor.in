@@ -14,9 +14,9 @@ try {
 }
 export const auth = authInstance;
 
-export const db = firebaseConfig.firestoreDatabaseId
-  ? getFirestore(app, firebaseConfig.firestoreDatabaseId)
-  : getFirestore(app);
+const firestoreDatabaseId =
+  import.meta.env.VITE_FIRESTORE_DATABASE_ID?.trim() || 'dbid';
+export const db = getFirestore(app, firestoreDatabaseId);
 
 export const storage = getStorage(app);
 storage.maxUploadRetryTime = 5000;

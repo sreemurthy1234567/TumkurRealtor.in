@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react';
-import { Search, SlidersHorizontal, MapPin, MessageCircle, Calendar, ShieldCheck, X, Heart, Scale, Youtube, Eye } from 'lucide-react';
+import { Search, SlidersHorizontal, MapPin, MessageCircle, ShieldCheck, X, Heart, Scale, Youtube, Eye } from 'lucide-react';
 import { ImageWithFallback } from '../ImageWithFallback.tsx';
 import { matchesPropertyKeyword } from './PublicHeader.tsx';
 import { parseYouTubeUrl } from '../../utils/youtube.ts';
@@ -469,17 +469,17 @@ export function AgriculturalPage({
                         type="button"
                         disabled
                         aria-disabled="true"
-                        title="Site visits disabled — Property Sold"
+                        title="Enquiries disabled — Property Sold"
                         className="h-10 rounded-lg bg-[#EAE8E5] text-[#76777B] border border-[#D6D4CE] text-xs font-semibold inline-flex items-center justify-center gap-1.5 opacity-55 cursor-not-allowed"
                       >
-                        <Calendar className="w-4 h-4" />
-                        <span>Schedule Visit</span>
+                        <Eye className="w-4 h-4" />
+                        <span>More Details</span>
                       </button>
                     </div>
                     <button
                       type="button"
                       onClick={() => onOpenProperty(item, 'details')}
-                      className="h-10 w-full rounded-lg bg-[#EFEEEB] hover:bg-[#E4E2DF] text-[#1B1C1A] text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
+                      className="h-10 w-full rounded-lg bg-[#AC2A5E] hover:bg-[#8C0B46] text-white text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
                     >
                       <Eye className="w-4 h-4" />
                       <span>View Sold Reference</span>
@@ -500,11 +500,11 @@ export function AgriculturalPage({
                     </a>
                     <button
                       type="button"
-                      onClick={() => onOpenProperty(item, 'visit')}
-                      className="h-10 rounded-lg bg-[#0F1115] hover:bg-[#23262F] text-white text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
+                      onClick={() => onOpenProperty(item, 'details')}
+                      className="h-10 rounded-lg bg-[#AC2A5E] hover:bg-[#8C0B46] text-white text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
                     >
-                      <Calendar className="w-4 h-4" />
-                      <span>Schedule Visit</span>
+                      <Eye className="w-4 h-4" />
+                      <span>More Details</span>
                     </button>
                   </div>
                 )}
